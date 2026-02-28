@@ -21,7 +21,7 @@ export default function BasicElectronics(){
                             <a href="https://electronics-store-api-two.vercel.app/api/products/category/laptops" target="_blank" rel="noopener noreferrer" className='text-white underline'>https://electronics-store-api-two.vercel.app/api/products/category/laptops</a>
                         </div>
                     </div>
-                    <hr class="w-[95%] m-auto border-2 border-white mt-10"></hr>
+                    <hr className="w-[95%] m-auto border-2 border-white mt-10"></hr>
                     {/* Screen */}
                     <div className='w-full mt-10'>
                         <h3 className='text-4xl font-bold text-white text-center font'>Screen</h3>
@@ -30,7 +30,7 @@ export default function BasicElectronics(){
                             <a href="https://electronics-store-api-two.vercel.app/api/products/category/screen" target="_blank" rel="noopener noreferrer" className='text-white underline'>https://electronics-store-api-two.vercel.app/api/products/category/screen</a>
                         </div>
                     </div>
-                    <hr class="w-[95%] m-auto border-2 border-white mt-10"></hr>
+                    <hr className="w-[95%] m-auto border-2 border-white mt-10"></hr>
                     {/* Cases */}
                     <div className='w-full mt-10'>
                         <h3 className='text-4xl font-bold text-white text-center font'>Cases</h3>
@@ -39,7 +39,7 @@ export default function BasicElectronics(){
                             <a href="https://electronics-store-api-two.vercel.app/api/products/category/case" target="_blank" rel="noopener noreferrer" className='text-white underline'>https://electronics-store-api-two.vercel.app/api/products/category/case</a>
                         </div>
                     </div>
-                    <hr class="w-[95%] m-auto border-2 border-white mt-10"></hr>
+                    <hr className="w-[95%] m-auto border-2 border-white mt-10"></hr>
                     {/* Keyboard */}
                     <div className='w-full mt-10'>
                         <h3 className='text-4xl font-bold text-white text-center font'>Keyboard</h3>
@@ -48,7 +48,7 @@ export default function BasicElectronics(){
                             <a href="https://electronics-store-api-two.vercel.app/api/products/category/keyboard" target="_blank" rel="noopener noreferrer" className='text-white underline'>https://electronics-store-api-two.vercel.app/api/products/category/keyboard</a>
                         </div>
                     </div>
-                    <hr class="w-[95%] m-auto border-2 border-white mt-10"></hr>
+                    <hr className="w-[95%] m-auto border-2 border-white mt-10"></hr>
                     {/* Mouse */}
                     <div className='w-full mt-10'>
                         <h3 className='text-4xl font-bold text-white text-center font'>Mouse</h3>
@@ -57,7 +57,7 @@ export default function BasicElectronics(){
                             <a href="https://electronics-store-api-two.vercel.app/api/products/category/mouse" target="_blank" rel="noopener noreferrer" className='text-white underline'>https://electronics-store-api-two.vercel.app/api/products/category/mouse</a>
                         </div>
                     </div>
-                    <hr class="w-[95%] m-auto border-2 border-white mt-10"></hr>
+                    <hr className="w-[95%] m-auto border-2 border-white mt-10"></hr>
                     {/* Speaker */}
                     <div className='w-full mt-10'>
                         <h3 className='text-4xl font-bold text-white text-center font'>Speaker</h3>
@@ -66,7 +66,7 @@ export default function BasicElectronics(){
                             <a href="https://electronics-store-api-two.vercel.app/api/products/category/speakers" target="_blank" rel="noopener noreferrer" className='text-white underline'>https://electronics-store-api-two.vercel.app/api/products/category/speakers</a>
                         </div>
                     </div>
-                    <hr class="w-[95%] m-auto border-2 border-white mt-10"></hr>
+                    <hr className="w-[95%] m-auto border-2 border-white mt-10"></hr>
                     {/* Printer */}
                     <div className='w-full mt-10'>
                         <h3 className='text-4xl font-bold text-white text-center font'>Printer</h3>

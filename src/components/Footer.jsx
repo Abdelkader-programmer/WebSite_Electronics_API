@@ -24,7 +24,6 @@ export default function Footer(){
                             <a href="https://www.facebook.com/share/16fv1Xr1uu/" rel="noopener"  target="_blank" title="Facebook"><FacebookRoundedIcon className='text-black' sx={{ width: "55px", height: "55px" }} /></a>
                             <a href="https://github.com/Abdelkader-programmer" rel="noopener" target="_blank" title="Github"><GitHubIcon className='text-black' sx={{ width: "55px", height: "55px" }} /></a>
                             <a href="https://www.linkedin.com/in/abdelkader-mahmoud/" rel="noopener" target="_blank" title="Linkedin"><LinkedInIcon className='text-black' sx={{ width: "55px", height: "55px" }} /></a>
-                            <a href="https://www.tiktok.com/@abdelkader6551?is_from_webapp=1&sender_device=pc" rel="noopener" target="_blank" title="Tiktok"></a>
                         </div>
                     </div>
                     <div className='w-[90%] m-auto mt-5'>

@@ -19,7 +19,7 @@ export default function Peripherals(){
                             <a href="https://electronics-store-api-two.vercel.app/api/products/category/motherboard" target="_blank" rel="noopener noreferrer" className='text-white underline'>https://electronics-store-api-two.vercel.app/api/products/category/motherboard</a>
                         </div>
                     </div>
-                    <hr class="w-[95%] m-auto border-2 border-white mt-10"></hr>
+                    <hr className="w-[95%] m-auto border-2 border-white mt-10"></hr>
                     {/* Ram */}
                     <div className='w-full mt-10'>
                         <h3 className='text-4xl font-bold text-white text-center font'>Ram</h3>
@@ -28,7 +28,7 @@ export default function Peripherals(){
                             <a href="https://electronics-store-api-two.vercel.app/api/products/category/ram" target="_blank" rel="noopener noreferrer" className='text-white underline'>https://electronics-store-api-two.vercel.app/api/products/category/ram</a>
                         </div>
                     </div>
-                    <hr class="w-[95%] m-auto border-2 border-white mt-10"></hr>
+                    <hr className="w-[95%] m-auto border-2 border-white mt-10"></hr>
                     {/* Gpus */}
                     <div className='w-full mt-10'>
                         <h3 className='text-4xl font-bold text-white text-center font'>Gpus</h3>
@@ -37,7 +37,7 @@ export default function Peripherals(){
                             <a href="https://electronics-store-api-two.vercel.app/api/products/category/gpu" target="_blank" rel="noopener noreferrer" className='text-white underline'>https://electronics-store-api-two.vercel.app/api/products/category/gpu</a>
                         </div>
                     </div>
-                    <hr class="w-[95%] m-auto border-2 border-white mt-10"></hr>
+                    <hr className="w-[95%] m-auto border-2 border-white mt-10"></hr>
                     {/* Cpus */}
                     <div className='w-full mt-10'>
                         <h3 className='text-4xl font-bold text-white text-center font'>Cpus</h3>
@@ -46,7 +46,7 @@ export default function Peripherals(){
                             <a href="https://electronics-store-api-two.vercel.app/api/products/category/cpu" target="_blank" rel="noopener noreferrer" className='text-white underline'>https://electronics-store-api-two.vercel.app/api/products/category/cpu</a>
                         </div>
                     </div>
-                    <hr class="w-[95%] m-auto border-2 border-white mt-10"></hr>
+                    <hr className="w-[95%] m-auto border-2 border-white mt-10"></hr>
                     {/* Accessories */}
                     <div className='w-full mt-10'>
                         <h3 className='text-4xl font-bold text-white text-center font'>Accessories</h3>
